@@ -1,5 +1,8 @@
 # Keyboard Shortcuts
 
+
+[Full configured XFCE4 file](https://github.com/CoinBR/coin-os-configs/blob/master/home/coinbr/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-keyboard-shortcuts.xml) 
+
 - Here are the shortcuts I would like to remember.
 - Some of them are from the linux distribution itself, and some others were created by me
 <sub>obs: 
@@ -38,7 +41,7 @@
 | Tile Window Right |  WinKey + KP_6 | tile_right_key |
 | Tile Window Top | WinKey + KP_8  | tile_up_key |
 | Tile Window Bottom | WinKey + KP_2  |  tile_down_key|
-| Maximize Window | WinKey + KP_0 | maximize_window_key |
+| Maximize Window | WinKey + KP_5 | maximize_window_key |
 
 ***
 
